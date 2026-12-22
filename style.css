@@ -172,7 +172,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
 
 .hero-visual { min-height: 540px; position: relative; display: grid; place-items: center; }
 .visual-card {
-  width: min(390px, 80%);
+  width: min(400px, 80%);
   aspect-ratio: .78;
   background: var(--mint);
   border: 1px solid rgba(25,59,50,.08);
