@@ -154,7 +154,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
   display: inline-flex;
   align-items: center;
   gap: 30px;
-  padding: 0 22px;
+  padding: 0 24px;
   background: var(--ink);
   color: var(--cream);
   border-radius: 10px;
