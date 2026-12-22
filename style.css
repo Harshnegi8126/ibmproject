@@ -144,7 +144,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
 .hero h1 {
   margin: 28px 0 24px;
   font: 800 clamp(58px, 7vw, 96px)/.97 "Manrope", sans-serif;
-  letter-spacing: -5px;
+  letter-spacing: -5.2px;
 }
 .hero h1 em { color: var(--green); font-style: normal; }
 .hero-lead { max-width: 510px; color: var(--muted); font-size: 16px; line-height: 1.85; }
