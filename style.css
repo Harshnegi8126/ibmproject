@@ -143,7 +143,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
 .status-pill span { width: 7px; height: 7px; border-radius: 50%; background: var(--green-bright); box-shadow: 0 0 0 4px rgba(131, 184, 158, .18); }
 .hero h1 {
   margin: 28px 0 24px;
-  font: 800 clamp(56px, 7vw, 94px)/.97 "Manrope", sans-serif;
+  font: 800 clamp(58px, 7vw, 96px)/.97 "Manrope", sans-serif;
   letter-spacing: -5px;
 }
 .hero h1 em { color: var(--green); font-style: normal; }
