@@ -88,7 +88,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
 .desktop-nav a:hover { color: var(--green); }
 .header-actions { display: flex; align-items: center; gap: 10px; }
 .icon-button, .menu-button {
-  width: 42px;
+  width: 44px;
   height: 42px;
   border: 1px solid var(--line);
   border-radius: 50%;
