@@ -1,18 +1,22 @@
-MINDMATE AI — STUDENT WELLNESS ASSISTANT
-How to run:
-1. Extract the project ZIP.
-2. Open the MindMateAI_Website folder.
-3. Double-click index.html, or open it in a browser.
-4. Internet is only needed for the optional Google Fonts import; the app features run locally.
+MINDMATE — STUDENT WELLNESS COMPANION
 
-Features:
-- Mood check-in with supportive suggestions
-- Guided visual breathing exercise with start/stop
-- Thought parking lot (page-only; not transmitted)
-- Break-a-task-into-a-small-step tool
-- Rule-based support chat with predefined responses
-- Responsive layout for mobile and desktop
-- Support information and safety limitations
+Run:
+1. Open the MindMateAI_Website folder.
+2. Double-click index.html, or serve the folder with a local static server.
+3. Internet is only needed for the optional Google Fonts import.
+
+Experience:
+- Responsive, accessible wellness landing page
+- Four-state mood check-in with supportive suggestions
+- 60-second visual breathing pause
+- Session-only thought parking lot
+- Five-minute task breakdown helper
+- Rule-based supportive guide demo
+- Light/dark theme preference
+- Clear support and safety information
 
 Technical honesty:
-This is a front-end educational prototype. The chat uses keyword rules and predefined responses; it is not a trained AI model, not connected to a backend, and not a medical diagnostic service. Do not enter sensitive personal details. For formal use, verify local helpline information and consult qualified professionals.
+This is a front-end educational prototype. The guide uses keyword rules and predefined
+responses; it is not a trained AI model, not connected to a backend, and not a medical
+diagnostic service. Do not enter sensitive personal details. For formal use, verify
+local helpline information and consult qualified professionals.

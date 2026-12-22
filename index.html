@@ -3,83 +3,229 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MindMate AI | Student Wellness Companion</title>
+  <meta name="theme-color" content="#193b32">
+  <meta name="description" content="MindMate is a calm, private wellness companion for students.">
+  <title>MindMate — A calmer way to study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#"><span class="brand-icon">✦</span> MindMate <small>STUDENT WELLNESS</small></a>
-    <nav><a href="#checkin">Mood check-in</a><a href="#tools">Wellness tools</a><a href="#support">Get support</a></nav>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="MindMate home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 36 36"><path d="M18 4c1.8 7.7 6.3 12.2 14 14-7.7 1.8-12.2 6.3-14 14-1.8-7.7-6.3-12.2-14-14 7.7-1.8 12.2-6.3 14-14Z"/></svg>
+      </span>
+      <span><strong>MindMate</strong><small>STUDENT WELLNESS</small></span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#check-in">Check in</a>
+      <a href="#tools">Reset tools</a>
+      <a href="#support">Get support</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-button" id="theme-button" type="button" aria-label="Switch to dark theme" title="Change theme">
+        <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+      <a class="header-cta" href="#check-in">Begin a check-in <span>↗</span></a>
+      <button class="menu-button" id="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+      <a href="#check-in">Check in</a>
+      <a href="#tools">Reset tools</a>
+      <a href="#support">Get support</a>
+    </nav>
   </header>
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">A SMALL PAUSE CAN HELP</p>
-        <h1>Your well-being<br><span>matters, too.</span></h1>
-        <p class="intro">A calm, student-friendly space to check in with yourself, reset between tasks, and explore healthy ways to manage everyday study stress.</p>
-        <a class="primary-link" href="#checkin">Start a check-in <span>→</span></a>
-        <p class="tiny">Private demo • No account required • Not a medical service</p>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy reveal">
+        <div class="status-pill"><span></span> A private, quiet place for students</div>
+        <h1>Make room for<br><em>yourself.</em></h1>
+        <p class="hero-lead">A gentle companion for the moments between classes, exams, and everything else. Pause, check in, and find your next small step.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#check-in">Start with a check-in <span>→</span></a>
+          <a class="text-link" href="#tools">Explore reset tools <span>↓</span></a>
+        </div>
+        <div class="trust-row">
+          <span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2l6 2v5c0 4-2.5 7-6 9-3.5-2-6-5-6-9V4l6-2Z"/><path d="M7 10l2 2 4-4"/></svg>Private by design</span>
+          <span><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M10 6v4l3 2"/></svg>No account needed</span>
+        </div>
       </div>
-      <div class="hero-art">
-        <div class="sun"></div><div class="plant">✿</div>
-        <div class="quote-card"><span class="quote-mark">“</span><p>You don't have to solve everything today. Start with one small step.</p><small>YOUR GENTLE REMINDER</small></div>
-        <div class="float-dot d1"></div><div class="float-dot d2"></div>
+
+      <div class="hero-visual reveal" aria-label="A calm illustration of a student taking a mindful pause">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="visual-card">
+          <div class="visual-top">
+            <span>YOUR DAILY PAUSE</span>
+            <span class="live-dot">●</span>
+          </div>
+          <div class="mindful-figure">
+            <div class="head"></div>
+            <div class="hair"></div>
+            <div class="body"></div>
+            <div class="arm arm-left"></div>
+            <div class="arm arm-right"></div>
+          </div>
+          <blockquote>
+            <span>“</span>
+            <p>Progress can be quiet.<br>You’re allowed to pause.</p>
+          </blockquote>
+          <div class="visual-footer"><span>01</span><span>Take one slow breath</span></div>
+        </div>
+        <div class="floating-note note-one"><span>✦</span><div><small>YOUR SPACE</small><b>Unhurried. Unjudged.</b></div></div>
+        <div class="floating-note note-two"><span>☼</span><div><small>TODAY'S REMINDER</small><b>Small steps count.</b></div></div>
       </div>
     </section>
 
-    <section class="section" id="checkin">
-      <div class="section-heading"><div><p class="eyebrow">01 / CHECK IN</p><h2>How are you feeling today?</h2></div><p>There are no right or wrong answers.<br>Choose what feels closest right now.</p></div>
-      <div class="mood-grid">
-        <button class="mood" data-mood="Great"><span>☀️</span><b>Great</b><small>Feeling good</small></button>
-        <button class="mood" data-mood="Okay"><span>🌤️</span><b>Okay</b><small>Taking it as it comes</small></button>
-        <button class="mood" data-mood="Stressed"><span>🌧️</span><b>Stressed</b><small>A lot on my mind</small></button>
-        <button class="mood" data-mood="Low"><span>🌙</span><b>Low</b><small>Need a gentle moment</small></button>
-      </div>
-      <div id="mood-result" class="result-card" aria-live="polite"><div class="result-icon">♡</div><div><b>Your check-in will appear here.</b><p>Select a mood above to get a supportive suggestion.</p></div></div>
-    </section>
-
-    <section class="section tools-section" id="tools">
-      <div class="section-heading"><div><p class="eyebrow">02 / RESET</p><h2>Small tools, real breaks.</h2></div><p>Try one activity. You can stop whenever you want.</p></div>
-      <div class="tool-grid">
-        <article class="tool-card breathing">
-          <div class="tool-top"><span class="tool-icon">◉</span><span class="tag">60 SECONDS</span></div>
-          <h3>Breathing space</h3><p>Follow a gentle visual breathing rhythm. Keep it comfortable and breathe normally if this doesn't feel right for you.</p>
-          <div class="breath-circle" id="breath-circle"><span id="breath-text">Ready?</span></div>
-          <button class="button secondary" id="breath-button">Start breathing</button><p class="micro" id="breath-status">A short guided pause</p>
-        </article>
-        <article class="tool-card">
-          <div class="tool-top"><span class="tool-icon lavender">✎</span><span class="tag">2 MINUTES</span></div>
-          <h3>Thought parking lot</h3><p>Write down what is taking up your attention. This stays in this browser session only.</p>
-          <textarea id="thought-input" rows="4" placeholder="One thing on my mind is..."></textarea>
-          <button class="button secondary" id="thought-button">Save this thought locally</button><p class="micro" id="thought-status">Nothing is sent to a server.</p>
-        </article>
-        <article class="tool-card">
-          <div class="tool-top"><span class="tool-icon peach">✦</span><span class="tag">STUDY RESET</span></div>
-          <h3>One small next step</h3><p>When a task feels too big, make the next action smaller and easier to begin.</p>
-          <label for="task-input">What are you working on?</label>
-          <input id="task-input" type="text" placeholder="e.g. revise one maths topic">
-          <button class="button secondary" id="task-button">Make it manageable</button>
-          <div id="task-result" class="mini-result">Your next step will appear here.</div>
-        </article>
+    <section class="ticker" aria-label="MindMate principles">
+      <div class="ticker-track">
+        <span>BE KIND TO YOUR MIND</span><i>✦</i><span>ONE MOMENT AT A TIME</span><i>✦</i><span>YOUR WELL-BEING MATTERS</span><i>✦</i>
+        <span>BE KIND TO YOUR MIND</span><i>✦</i><span>ONE MOMENT AT A TIME</span><i>✦</i><span>YOUR WELL-BEING MATTERS</span><i>✦</i>
       </div>
     </section>
 
-    <section class="section chat-section">
-      <div class="section-heading"><div><p class="eyebrow">03 / TALK IT THROUGH</p><h2>A supportive check-in</h2></div><p>This demo uses simple, predefined responses.<br>It is not a trained AI or therapist.</p></div>
-      <div class="chat-box">
-        <div class="chat-head"><span class="bot-avatar">✦</span><div><b>MindMate Guide</b><small><span class="online"></span> Demo support assistant</small></div></div>
-        <div id="chat-messages" class="chat-messages" aria-live="polite"><div class="bubble bot">Hi! What's on your mind today? You can choose a topic below, or type a short message. You don't need to share personal details.</div></div>
-        <form id="chat-form" class="chat-form"><input id="chat-input" type="text" placeholder="Type a message..." aria-label="Type a message"><button type="submit" aria-label="Send message">↑</button></form>
-        <div class="quick-prompts"><button data-prompt="I feel stressed about exams">Exam stress</button><button data-prompt="I cannot focus on studying">Focus</button><button data-prompt="I need encouragement">Encouragement</button><button data-prompt="I want to talk to someone">Find support</button></div>
+    <section class="check-in section-shell" id="check-in">
+      <div class="section-intro reveal">
+        <p class="section-kicker">01 / DAILY CHECK-IN</p>
+        <h2>How does today feel?</h2>
+        <p>There is no right answer. Choose the mood that feels closest right now.</p>
+      </div>
+
+      <div class="mood-grid reveal" role="group" aria-label="Choose your mood">
+        <button class="mood-card" data-mood="Great" type="button" aria-pressed="false">
+          <span class="mood-icon sunny"><i></i></span><b>Great</b><small>Light and energized</small><em>↗</em>
+        </button>
+        <button class="mood-card" data-mood="Okay" type="button" aria-pressed="false">
+          <span class="mood-icon calm"><i></i></span><b>Okay</b><small>Taking it as it comes</small><em>↗</em>
+        </button>
+        <button class="mood-card" data-mood="Stressed" type="button" aria-pressed="false">
+          <span class="mood-icon cloud"><i></i></span><b>Stressed</b><small>A lot on my mind</small><em>↗</em>
+        </button>
+        <button class="mood-card" data-mood="Low" type="button" aria-pressed="false">
+          <span class="mood-icon moon"><i></i></span><b>Low</b><small>Need a gentle moment</small><em>↗</em>
+        </button>
+      </div>
+
+      <div class="mood-response reveal" id="mood-response" aria-live="polite">
+        <div class="response-mark">✦</div>
+        <div><small>A GENTLE NEXT STEP</small><h3>Choose a feeling above to begin.</h3><p>Your check-in stays in this browser and is never sent anywhere.</p></div>
+        <span class="response-number">01</span>
       </div>
     </section>
 
-    <section class="support-band" id="support">
-      <div><p class="eyebrow">YOU DON'T HAVE TO HANDLE IT ALONE</p><h2>Support from a real person matters.</h2><p>If stress feels overwhelming, affects daily life, or you are worried about your safety, reach out to a trusted adult, school counsellor, or qualified mental-health professional. In India, Tele-MANAS provides mental-health support at <b>14416</b> or <b>1-800-891-4416</b>. If there is immediate danger, contact local emergency services.</p></div>
-      <div class="support-icon">♡</div>
+    <section class="tools-section" id="tools">
+      <div class="section-shell">
+        <div class="section-intro tools-heading reveal">
+          <div><p class="section-kicker">02 / RESET TOOLS</p><h2>Small pauses.<br>Real relief.</h2></div>
+          <p>Simple activities for the in-between moments. Use only what feels comfortable.</p>
+        </div>
+
+        <div class="tool-layout">
+          <article class="feature-tool breathing-tool reveal">
+            <div class="tool-label"><span>01</span><small>BREATHING SPACE</small></div>
+            <div class="breathing-stage">
+              <div class="breath-ring" id="breath-ring"><div><span id="breath-text">Ready?</span><small id="breath-counter">60 sec</small></div></div>
+            </div>
+            <div class="tool-copy">
+              <h3>Come back to now.</h3>
+              <p>Follow the gentle circle. Keep your breathing natural and stop whenever you need.</p>
+              <button class="light-button" id="breath-button" type="button">Begin 60-second pause <span>→</span></button>
+            </div>
+          </article>
+
+          <div class="tool-stack">
+            <article class="small-tool reveal">
+              <div class="tool-label"><span>02</span><small>THOUGHT PARKING LOT</small></div>
+              <h3>Put it down for now.</h3>
+              <p>Write what is taking up space. It stays only in this browser session.</p>
+              <textarea id="thought-input" rows="3" maxlength="280" placeholder="One thing on my mind..."></textarea>
+              <div class="tool-action-row"><button class="dark-button" id="thought-button" type="button">Save for this session</button><span id="thought-status">Nothing is sent</span></div>
+            </article>
+
+            <article class="small-tool task-tool reveal">
+              <div class="tool-label"><span>03</span><small>ONE SMALL STEP</small></div>
+              <h3>Make a task smaller.</h3>
+              <p>Turn a big task into a five-minute first move.</p>
+              <div class="input-row"><input id="task-input" type="text" maxlength="80" placeholder="e.g. revise biology"><button id="task-button" type="button" aria-label="Create a small first step">→</button></div>
+              <div class="task-response" id="task-response">Your first small step will appear here.</div>
+            </article>
+          </div>
+        </div>
+      </div>
     </section>
-    <footer><div class="brand">✦ MindMate <small>STUDENT WELLNESS</small></div><p>Educational prototype • Built for SDG 3: Good Health and Well-being</p><p class="footer-note">MindMate does not diagnose, treat, or replace professional care. Demo responses are general wellness suggestions.</p></footer>
+
+    <section class="guide-section section-shell" id="guide">
+      <div class="section-intro reveal">
+        <p class="section-kicker">03 / SUPPORTIVE GUIDE</p>
+        <h2>Talk it through.</h2>
+        <p>A simple, rule-based demo for everyday study stress—not a trained AI or therapist.</p>
+      </div>
+
+      <div class="guide-card reveal">
+        <div class="guide-sidebar">
+          <div class="guide-avatar"><span>✦</span></div>
+          <div><small>MINDMATE GUIDE</small><h3>A calm place to begin.</h3><p>Choose a topic or type a short message. Please don’t share sensitive personal details.</p></div>
+          <div class="guide-availability"><i></i> Demo guide online</div>
+        </div>
+        <div class="chat-panel">
+          <div class="chat-messages" id="chat-messages" aria-live="polite">
+            <div class="chat-bubble bot">Hi, I’m here to offer general wellness ideas. What feels most present today?</div>
+          </div>
+          <div class="quick-prompts" aria-label="Suggested topics">
+            <button data-prompt="I feel stressed about exams" type="button">Exam stress</button>
+            <button data-prompt="I cannot focus" type="button">Focus reset</button>
+            <button data-prompt="I need encouragement" type="button">Encouragement</button>
+          </div>
+          <form class="chat-form" id="chat-form">
+            <input id="chat-input" type="text" maxlength="240" autocomplete="off" placeholder="Type a short message..." aria-label="Message the MindMate guide">
+            <button type="submit" aria-label="Send message">↑</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="support-section" id="support">
+      <div class="section-shell support-inner">
+        <div class="support-copy reveal">
+          <p class="section-kicker">YOU DON’T HAVE TO HANDLE IT ALONE</p>
+          <h2>Real support is<br>always worth reaching for.</h2>
+          <p>If stress feels overwhelming, keeps affecting daily life, or you are worried about safety, tell a trusted adult, school counsellor, or qualified mental-health professional.</p>
+          <div class="support-actions">
+            <a href="tel:14416">Call Tele-MANAS <strong>14416</strong> <span>↗</span></a>
+            <a href="tel:18008914416">Alternate line <strong>1-800-891-4416</strong> <span>↗</span></a>
+          </div>
+          <small>In immediate danger, contact local emergency services.</small>
+        </div>
+        <div class="support-art reveal" aria-hidden="true">
+          <div class="support-circle circle-one"></div>
+          <div class="support-circle circle-two"></div>
+          <div class="support-heart">♡</div>
+          <span>REACH OUT</span>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer>
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M18 4c1.8 7.7 6.3 12.2 14 14-7.7 1.8-12.2 6.3-14 14-1.8-7.7-6.3-12.2-14-14 7.7-1.8 12.2-6.3 14-14Z"/></svg></span>
+      <div><strong>MindMate</strong><small>STUDENT WELLNESS</small></div>
+    </div>
+    <p>Educational prototype · Built for SDG 3: Good Health and Well-being</p>
+    <p class="footer-disclaimer">MindMate does not diagnose, treat, or replace professional care.</p>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
