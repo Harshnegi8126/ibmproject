@@ -12,7 +12,7 @@
   --yellow: #f1d98f;
   --line: rgba(25, 59, 50, .14);
   --shadow: 0 24px 70px rgba(25, 59, 50, .12);
-  --radius: 28px;
+  --radius: 29px;
 }
 
 * { box-sizing: border-box; }
