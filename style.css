@@ -239,7 +239,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
 .section-kicker { margin: 0 0 15px; color: var(--green); font-size: 9px; font-weight: 800; letter-spacing: 2.2px; }
 .section-intro h2, .support-copy h2 {
   margin: 0;
-  font: 800 clamp(38px, 5vw, 58px)/1.08 "Manrope", sans-serif;
+  font: 800 clamp(40px, 5vw, 60px)/1.08 "Manrope", sans-serif;
   letter-spacing: -2.8px;
 }
 .section-intro > p:last-child { max-width: 480px; margin: 18px 0 0; color: var(--muted); font-size: 14px; line-height: 1.7; }
