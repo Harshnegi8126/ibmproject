@@ -219,7 +219,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
   padding: 13px 16px;
   background: var(--paper);
   border: 1px solid var(--line);
-  border-radius: 13px;
+  border-radius: 14px;
   box-shadow: 0 15px 35px rgba(25,59,50,.11);
 }
 .floating-note > span { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 10px; background: var(--mint); color: var(--green); }
