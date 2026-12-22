@@ -72,7 +72,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
 }
 .brand { display: flex; align-items: center; gap: 11px; }
 .brand-mark {
-  width: 38px;
+  width: 40px;
   height: 38px;
   display: grid;
   place-items: center;
