@@ -123,7 +123,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
   padding-bottom: 90px;
   display: grid;
   grid-template-columns: .92fr 1.08fr;
-  gap: 72px;
+  gap: 76px;
   align-items: center;
 }
 .hero-copy { padding-left: 28px; }
