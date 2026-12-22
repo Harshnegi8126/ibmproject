@@ -157,7 +157,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
   padding: 0 24px;
   background: var(--ink);
   color: var(--cream);
-  border-radius: 10px;
+  border-radius: 12px;
   font-size: 13px;
   font-weight: 700;
   box-shadow: 0 12px 30px rgba(25, 59, 50, .16);
