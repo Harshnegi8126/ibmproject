@@ -240,7 +240,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
 .section-intro h2, .support-copy h2 {
   margin: 0;
   font: 800 clamp(40px, 5vw, 60px)/1.08 "Manrope", sans-serif;
-  letter-spacing: -2.8px;
+  letter-spacing: -3px;
 }
 .section-intro > p:last-child { max-width: 480px; margin: 18px 0 0; color: var(--muted); font-size: 14px; line-height: 1.7; }
 .mood-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
