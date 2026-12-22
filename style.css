@@ -176,7 +176,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
   aspect-ratio: .78;
   background: var(--mint);
   border: 1px solid rgba(25,59,50,.08);
-  border-radius: 46% 46% 24px 24px;
+  border-radius: 47% 47% 25px 25px;
   overflow: hidden;
   position: relative;
   box-shadow: var(--shadow);
