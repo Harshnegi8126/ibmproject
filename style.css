@@ -183,7 +183,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
   z-index: 2;
 }
 .visual-top {
-  height: 52px;
+  height: 54px;
   display: flex;
   justify-content: space-between;
   align-items: center;
