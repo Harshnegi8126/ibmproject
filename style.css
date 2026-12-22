@@ -61,7 +61,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
 
 .site-header {
   height: 88px;
-  max-width: 1280px;
+  max-width: 1240px;
   margin: 0 auto;
   padding: 0 34px;
   display: flex;
