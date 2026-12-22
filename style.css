@@ -276,7 +276,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
   padding: 26px 32px;
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 22px;
   background: var(--ink);
   color: var(--cream);
   border-radius: 20px;
