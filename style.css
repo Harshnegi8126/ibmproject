@@ -189,7 +189,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
   align-items: center;
   padding: 0 24px;
   font-size: 9px;
-  letter-spacing: 1.5px;
+  letter-spacing: 1.6px;
   font-weight: 700;
   color: var(--ink-soft);
 }
