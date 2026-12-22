@@ -60,7 +60,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
 .ambient-two { background: #f1c4a1; top: 52%; left: -260px; }
 
 .site-header {
-  height: 86px;
+  height: 88px;
   max-width: 1280px;
   margin: 0 auto;
   padding: 0 34px;
