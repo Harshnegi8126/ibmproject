@@ -150,7 +150,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
 .hero-lead { max-width: 510px; color: var(--muted); font-size: 16px; line-height: 1.85; }
 .hero-actions { display: flex; align-items: center; gap: 28px; margin-top: 32px; }
 .primary-button {
-  min-height: 52px;
+  min-height: 54px;
   display: inline-flex;
   align-items: center;
   gap: 28px;
