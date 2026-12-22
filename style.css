@@ -305,7 +305,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
 .feature-tool > .tool-label { position: absolute; top: 28px; left: 31px; z-index: 3; }
 .breathing-stage { height: 380px; display: grid; place-items: center; background: radial-gradient(circle at center, rgba(131,184,158,.24), transparent 55%); }
 .breath-ring {
-  width: 210px;
+  width: 212px;
   height: 210px;
   display: grid;
   place-items: center;
